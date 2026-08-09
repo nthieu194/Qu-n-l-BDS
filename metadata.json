@@ -1,0 +1,6 @@
+{
+  "name": "RealEstateOS",
+  "description": "Trợ lý điều hành môi giới BĐS - Hệ điều hành bán hàng cá nhân cho môi giới BĐS",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

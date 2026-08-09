@@ -1,0 +1,141 @@
+{
+  "entities": {
+    "users": {
+      "title": "Users",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "email": { "type": "string" },
+        "displayName": { "type": "string" },
+        "phone": { "type": "string" },
+        "location": { "type": "string" },
+        "monthlyTargetIncome": { "type": "number" },
+        "createdAt": { "type": "string" },
+        "updatedAt": { "type": "string" }
+      },
+      "required": ["id", "email"]
+    },
+    "customers": {
+      "title": "Customers",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "userId": { "type": "string" },
+        "name": { "type": "string" },
+        "phone": { "type": "string" },
+        "email": { "type": "string" },
+        "source": { "type": "string" },
+        "locationPreference": { "type": "string" },
+        "propertyType": { "type": "string" },
+        "budgetMin": { "type": "number" },
+        "budgetMax": { "type": "number" },
+        "purpose": { "type": "string" },
+        "timeframe": { "type": "string" },
+        "status": { "type": "string" },
+        "aiScore": { "type": "number" },
+        "aiCategory": { "type": "string" },
+        "aiReason": { "type": "string" },
+        "nextBestAction": { "type": "string" },
+        "notes": { "type": "string" },
+        "createdAt": { "type": "string" },
+        "updatedAt": { "type": "string" }
+      },
+      "required": ["id", "userId", "name", "phone"]
+    },
+    "properties": {
+      "title": "Properties",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "userId": { "type": "string" },
+        "code": { "type": "string" },
+        "title": { "type": "string" },
+        "propertyType": { "type": "string" },
+        "address": { "type": "string" },
+        "location": { "type": "string" },
+        "area": { "type": "number" },
+        "frontage": { "type": "number" },
+        "direction": { "type": "string" },
+        "bedrooms": { "type": "number" },
+        "price": { "type": "number" },
+        "pricePerSqm": { "type": "number" },
+        "legal": { "type": "string" },
+        "status": { "type": "string" },
+        "ownerName": { "type": "string" },
+        "ownerPhone": { "type": "string" },
+        "commissionPct": { "type": "number" },
+        "commissionAmount": { "type": "number" },
+        "images": { "type": "array", "items": { "type": "string" } },
+        "description": { "type": "string" },
+        "createdAt": { "type": "string" },
+        "updatedAt": { "type": "string" }
+      },
+      "required": ["id", "userId", "code", "title", "price"]
+    },
+    "opportunities": {
+      "title": "Opportunities",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "userId": { "type": "string" },
+        "customerId": { "type": "string" },
+        "customerName": { "type": "string" },
+        "propertyId": { "type": "string" },
+        "propertyTitle": { "type": "string" },
+        "stage": { "type": "string" },
+        "estimatedValue": { "type": "number" },
+        "estimatedCommission": { "type": "number" },
+        "probability": { "type": "number" },
+        "lastInteractionDate": { "type": "string" },
+        "nextAction": { "type": "string" },
+        "createdAt": { "type": "string" },
+        "updatedAt": { "type": "string" }
+      },
+      "required": ["id", "userId", "customerId", "stage"]
+    },
+    "tasks": {
+      "title": "Tasks",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "userId": { "type": "string" },
+        "title": { "type": "string" },
+        "type": { "type": "string" },
+        "customerId": { "type": "string" },
+        "propertyId": { "type": "string" },
+        "dueDate": { "type": "string" },
+        "priority": { "type": "string" },
+        "status": { "type": "string" },
+        "description": { "type": "string" },
+        "createdAt": { "type": "string" },
+        "updatedAt": { "type": "string" }
+      },
+      "required": ["id", "userId", "title", "dueDate", "status"]
+    },
+    "transactions": {
+      "title": "Transactions",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "userId": { "type": "string" },
+        "customerId": { "type": "string" },
+        "customerName": { "type": "string" },
+        "propertyId": { "type": "string" },
+        "propertyTitle": { "type": "string" },
+        "dealValue": { "type": "number" },
+        "depositDate": { "type": "string" },
+        "contractDate": { "type": "string" },
+        "commissionPct": { "type": "number" },
+        "grossCommission": { "type": "number" },
+        "ownerFee": { "type": "number" },
+        "partnerFee": { "type": "number" },
+        "marketingCost": { "type": "number" },
+        "netProfit": { "type": "number" },
+        "status": { "type": "string" },
+        "createdAt": { "type": "string" },
+        "updatedAt": { "type": "string" }
+      },
+      "required": ["id", "userId", "customerId", "propertyId", "dealValue"]
+    }
+  }
+}
